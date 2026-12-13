@@ -17,6 +17,7 @@ const sans = Outfit({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://bj-stern.vercel.app"),
   title: "BJ Stern — Fine Artist",
   description: `${BIOGRAPHY[0]} Studio: Russell Industrial Center, Building 2, unit 2-323, 1600 Clay Street, Detroit, MI 48211.`,
   openGraph: {
